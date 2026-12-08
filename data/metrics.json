@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-01T04:34:57.071398+00:00",
+  "updated_at": "2026-12-08T03:25:59.720638+00:00",
   "projects": {
     "ToolRegistry": {
       "pypi_monthly": 3343,
       "pypi_package": "toolregistry"
     },
     "llm-rosetta": {
-      "pypi_monthly": 8536,
+      "pypi_monthly": 8434,
       "pypi_package": "llm-rosetta"
     },
     "llm-comply": {
@@ -18,11 +18,11 @@
       "pypi_package": "argo-proxy"
     },
     "zerodep": {
-      "pypi_monthly": 1236,
+      "pypi_monthly": 1304,
       "pypi_package": "zerodep"
     },
     "tinyleaf": {
-      "pypi_monthly": 149,
+      "pypi_monthly": 164,
       "pypi_package": "tinyleaf"
     },
     "WeiLink": {
@@ -40,11 +40,11 @@
     "veilrender": {
       "pypi_monthly": 95,
       "pypi_package": "veilrender",
-      "docker_pulls": 8437,
+      "docker_pulls": 8819,
       "docker_image": "oaklight/veilrender"
     },
     "composerize-minimal": {
-      "docker_pulls": 158336,
+      "docker_pulls": 160084,
       "docker_image": "oaklight/composerize"
     }
   }
