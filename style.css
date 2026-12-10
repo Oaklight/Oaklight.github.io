@@ -196,6 +196,22 @@ a:focus-visible {
   transition: background 0.3s, border-color 0.3s;
 }
 
+/* ===== Site status ===== */
+.site-status {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  margin-top: 8px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+  color: var(--text-dim);
+  font-size: 0.78rem;
+}
+
+.status-sep {
+  color: var(--border);
+}
+
 /* ===== Command blocks ===== */
 .cmd-block {
   margin-bottom: 36px;

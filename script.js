@@ -36,6 +36,8 @@ const I18N = {
     proj_tinyleaf: 'Tiny, local-first, browser-based TeX editor with PDF preview and Git tools',
     proj_asr2clip: 'CLI tool to convert speech to clipboard text',
     cv_download: 'download (PDF)',
+    last_updated: 'last updated',
+    last_built: 'last built',
     pub_zerodep: 'Stdlib or Third-Party? Empirical Performance and Correctness of LLM-Assisted Zero-Dependency Python Libraries',
     pub_rosetta: 'LLM-Rosetta: A Hub-and-Spoke Intermediate Representation for Cross-Provider LLM API Translation',
     pub_unified_tool: 'Unified Tool Integration for LLMs: A Protocol-Agnostic Approach to Function Calling',
@@ -82,6 +84,8 @@ const I18N = {
     proj_tinyleaf: '本地优先的轻量级浏览器 TeX 编辑器，支持 PDF 预览和 Git 工具',
     proj_asr2clip: '语音转剪贴板文本 CLI 工具',
     cv_download: '下载简历 (PDF)',
+    last_updated: '最近更新',
+    last_built: '最近构建',
     pub_zerodep: 'Stdlib or Third-Party? LLM 辅助零依赖 Python 库的性能与正确性实证研究',
     pub_rosetta: 'LLM-Rosetta：面向跨提供商 LLM API 翻译的中心辐射型中间表示',
     pub_unified_tool: 'LLM 统一工具集成：协议无关的函数调用方法',
@@ -98,6 +102,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const systemThemeQuery = window.matchMedia('(prefers-color-scheme: light)');
 
   loadCachedMetrics();
+  loadBuildTimestamp();
 
   // --- Theme switching ---
   const themeButtons = document.querySelectorAll('[data-theme-btn]');
@@ -203,6 +208,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (!resp.ok) return;
       const data = await resp.json();
       const projects = data.projects || {};
+      setTimestamp('last-updated', data.updated_at);
 
       document.querySelectorAll('[data-metric-project]').forEach((el) => {
         const project = el.dataset.metricProject;
@@ -234,6 +240,33 @@ document.addEventListener('DOMContentLoaded', () => {
     } catch (_) {
       // Keep default labels if cache is unavailable.
     }
+  }
+
+  async function loadBuildTimestamp() {
+    try {
+      const resp = await fetch(window.location.pathname, {
+        method: 'HEAD',
+        cache: 'no-store',
+      });
+      if (!resp.ok) return;
+      setTimestamp('last-built', resp.headers.get('last-modified'));
+    } catch (_) {
+      // Keep the placeholder if the header is unavailable.
+    }
+  }
+
+  function setTimestamp(id, value) {
+    const el = document.getElementById(id);
+    if (!el || !value) return;
+    const date = new Date(value);
+    if (Number.isNaN(date.getTime())) return;
+    el.dateTime = date.toISOString();
+    el.textContent = formatTimestamp(date);
+  }
+
+  function formatTimestamp(date) {
+    const pad = (n) => String(n).padStart(2, '0');
+    return `${date.getUTCFullYear()}-${pad(date.getUTCMonth() + 1)}-${pad(date.getUTCDate())} ${pad(date.getUTCHours())}:${pad(date.getUTCMinutes())} UTC`;
   }
 
   function formatCompactNumber(value) {
