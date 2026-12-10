@@ -1,15 +1,20 @@
-name: Update metrics
+name: Nightly rebuild
 
 on:
   schedule:
-    - cron: '0 14 * * 1'
+    - cron: '17 3 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
+  pages: write
+
+concurrency:
+  group: nightly-rebuild
+  cancel-in-progress: false
 
 jobs:
-  update-metrics:
+  rebuild:
     runs-on: ubuntu-latest
     steps:
       - name: Check out repo
@@ -24,7 +29,16 @@ jobs:
         run: python3 scripts/update_metrics.py
 
       - name: Commit updated metrics
+        id: commit
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: 'Update cached project metrics'
           file_pattern: data/metrics.json
+
+      - name: Request Pages rebuild
+        # A metrics commit already triggers a Pages build. Only ask for one
+        # explicitly when nothing was pushed, so a quiet night still rebuilds.
+        if: steps.commit.outputs.changes_detected != 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds"
