@@ -1,0 +1,69 @@
+- key: pub_zerodep
+  venue: "[arXiv 2026]"
+  title: "Stdlib or Third-Party? Empirical Performance and Correctness of LLM-Assisted Zero-Dependency Python Libraries"
+  url: https://arxiv.org/abs/2605.21405
+  authors:
+    - {name: Peng Ding, me: true}
+    - {name: Rick Stevens}
+- key: pub_rosetta
+  venue: "[arXiv 2026]"
+  title: "LLM-Rosetta: A Hub-and-Spoke Intermediate Representation for Cross-Provider LLM API Translation"
+  url: https://arxiv.org/abs/2604.09360
+  authors:
+    - {name: Peng Ding, me: true}
+- key: pub_unified_tool
+  venue: "[arXiv 2025]"
+  title: "Unified Tool Integration for LLMs: A Protocol-Agnostic Approach to Function Calling"
+  url: https://arxiv.org/abs/2508.02979
+  authors:
+    - {name: Peng Ding, me: true}
+    - {name: Rick Stevens}
+- key: pub_toolregistry
+  venue: "[arXiv 2025]"
+  title: "Toolregistry: A protocol-agnostic tool management library for function-calling llms"
+  url: https://arxiv.org/abs/2507.10593
+  authors:
+    - {name: Peng Ding, me: true}
+    - {name: Rick Stevens}
+- key: pub_bior5
+  venue: "[SC'25 Workshop]"
+  title: "BioR5: A Three-Layer Architecture for Biological Reasoning in Scientific AI"
+  authors:
+    - {name: Peng Ding, me: true}
+    - {name: Thomas Brettin}
+    - {name: Rick Stevens}
+- key: pub_mango
+  venue: "[COLM 2024]"
+  title: "MANGO: A Benchmark for Evaluating Mapping and Navigation Abilities of Large Language Models"
+  url: https://openreview.net/forum?id=6vEfyp0o68
+  authors:
+    - {name: Peng Ding, me: true}
+    - {name: Jiading Fang}
+    - {name: Peng Li}
+    - {name: Kangrui Wang}
+    - {name: Xiaochen Zhou}
+    - {name: Mo Yu}
+    - {name: Jing Li}
+    - {name: Hongyuan Mei}
+    - {name: Matthew Walter}
+- key: pub_entropy
+  venue: "[ICML 2024]"
+  title: "Entropy-Reinforced Planning with Large Language Models for Drug Discovery"
+  url: https://proceedings.mlr.press/v235/liu24be.html
+  authors:
+    - {name: Xuefeng Liu}
+    - {name: Chih-Chan Tien}
+    - {name: Peng Ding, me: true}
+    - {name: Shu Jiang}
+    - {name: Rick Stevens}
+- key: pub_tvcg
+  venue: "[IEEE TVCG 2019]"
+  title: "Refocusable Gigapixel Panoramas for Immersive VR Experiences"
+  authors:
+    - {name: Wentao Lyu}
+    - {name: Peng Ding, me: true}
+    - {name: Y Zhang}
+    - {name: Anpei Chen}
+    - {name: Minye Wu}
+    - {name: Shu Yin}
+    - {name: Jingyi Yu}

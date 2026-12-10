@@ -1,0 +1,69 @@
+- key: pub_zerodep
+  venue: "[arXiv 2026]"
+  title: "Stdlib or Third-Party? LLM 辅助零依赖 Python 库的性能与正确性实证研究"
+  url: https://arxiv.org/abs/2605.21405
+  authors:
+    - {name: Peng Ding, me: true}
+    - {name: Rick Stevens}
+- key: pub_rosetta
+  venue: "[arXiv 2026]"
+  title: "LLM-Rosetta：面向跨提供商 LLM API 翻译的中心辐射型中间表示"
+  url: https://arxiv.org/abs/2604.09360
+  authors:
+    - {name: Peng Ding, me: true}
+- key: pub_unified_tool
+  venue: "[arXiv 2025]"
+  title: "LLM 统一工具集成：协议无关的函数调用方法"
+  url: https://arxiv.org/abs/2508.02979
+  authors:
+    - {name: Peng Ding, me: true}
+    - {name: Rick Stevens}
+- key: pub_toolregistry
+  venue: "[arXiv 2025]"
+  title: "Toolregistry：面向函数调用 LLM 的协议无关工具管理库"
+  url: https://arxiv.org/abs/2507.10593
+  authors:
+    - {name: Peng Ding, me: true}
+    - {name: Rick Stevens}
+- key: pub_bior5
+  venue: "[SC'25 Workshop]"
+  title: "BioR5：面向科学 AI 生物推理的三层架构"
+  authors:
+    - {name: Peng Ding, me: true}
+    - {name: Thomas Brettin}
+    - {name: Rick Stevens}
+- key: pub_mango
+  venue: "[COLM 2024]"
+  title: "MANGO：大语言模型地图理解与导航能力评测基准"
+  url: https://openreview.net/forum?id=6vEfyp0o68
+  authors:
+    - {name: Peng Ding, me: true}
+    - {name: Jiading Fang}
+    - {name: Peng Li}
+    - {name: Kangrui Wang}
+    - {name: Xiaochen Zhou}
+    - {name: Mo Yu}
+    - {name: Jing Li}
+    - {name: Hongyuan Mei}
+    - {name: Matthew Walter}
+- key: pub_entropy
+  venue: "[ICML 2024]"
+  title: "基于大语言模型的熵强化规划用于药物发现"
+  url: https://proceedings.mlr.press/v235/liu24be.html
+  authors:
+    - {name: Xuefeng Liu}
+    - {name: Chih-Chan Tien}
+    - {name: Peng Ding, me: true}
+    - {name: Shu Jiang}
+    - {name: Rick Stevens}
+- key: pub_tvcg
+  venue: "[IEEE TVCG 2019]"
+  title: "面向沉浸式 VR 体验的可重聚焦千兆像素全景图"
+  authors:
+    - {name: Wentao Lyu}
+    - {name: Peng Ding, me: true}
+    - {name: Y Zhang}
+    - {name: Anpei Chen}
+    - {name: Minye Wu}
+    - {name: Shu Yin}
+    - {name: Jingyi Yu}

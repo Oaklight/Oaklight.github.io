@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Peng Ding — pding@oaklight:~</title>
+  <meta name="description" content="Peng Ding — PhD Candidate in Computer Science at University of Chicago. AI Agents, Tool Orchestration, Multi-Agent Collaboration.">
+  <style>
+    html[data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #16181d;
+      --text: #d6deeb;
+    }
+
+    html[data-theme="light"] {
+      color-scheme: light;
+      --bg: #edf1f5;
+      --text: #243447;
+    }
+
+    html[data-theme="paper"] {
+      color-scheme: light;
+      --bg: #f3ecd2;
+      --text: #4d4334;
+    }
+
+    html,
+    body {
+      background: var(--bg);
+      color: var(--text);
+    }
+  </style>
+  <script>
+    (() => {
+      const root = document.documentElement;
+      const savedTheme = localStorage.getItem('theme');
+      const systemPrefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
+      root.setAttribute('data-theme', savedTheme || (systemPrefersLight ? 'light' : 'dark'));
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css?v={{ css_hash }}">
+</head>
+<body>
+
+<div class="terminal">
+  <!-- Title bar -->
+  <div class="title-bar">
+    <div class="dots">
+      <span class="dot red"></span>
+      <span class="dot yellow"></span>
+      <span class="dot green"></span>
+    </div>
+    <div class="title">pding@oaklight: ~</div>
+    <div class="controls">
+      <button data-theme-btn="dark" title="Dark">Dark</button>
+      <button data-theme-btn="light" class="active" title="Light">Light</button>
+      <button data-theme-btn="paper" title="Paper Yellow">Paper</button>
+      <span class="sep">|</span>
+      <button data-lang-btn="en" class="active">EN</button>
+      <button data-lang-btn="zh">中</button>
+    </div>
+  </div>
+
+  <!-- Terminal body -->
+  <div class="terminal-body">
+
+    <!-- whoami -->
+    <div class="cmd-block" id="whoami">
+      <div class="prompt-line">
+        <span class="prompt">$</span>
+        <span class="command">whoami</span>
+      </div>
+      <div class="output">
+        <div class="bio-name" data-i18n="name">{{ whoami.name }}</div>
+        <div class="bio-detail" data-i18n="title">{{ whoami.title }}</div>
+        <div class="bio-detail"><a href="{{ whoami.university.url }}" target="_blank" rel="noopener" data-i18n="university">{{ whoami.university.text }}</a> &middot; <span data-i18n="advisor">{{ whoami.advisor.label }}</span>: <a href="{{ whoami.advisor.url }}" target="_blank" rel="noopener">{{ whoami.advisor.name }}</a></div>
+        <div class="interests">
+          {% for tag in whoami.tags %}
+          <span class="tag" data-i18n="tag_{{ loop.index }}">{{ tag }}</span>
+          {% endfor %}
+        </div>
+        <div class="bio-detail" data-i18n-html="side_interest">{{ whoami_html | safe }}</div>
+        <div class="contact-links">
+          {% for contact in whoami.contacts %}
+          <a href="{{ contact.url }}" target="_blank" rel="noopener"><span class="label">{{ contact.label }}</span> {{ contact.text }}</a>
+          {% endfor %}
+          <a href="#" id="email-link"><span class="label">Email:</span> <span id="email-text">click to reveal</span></a>
+          <a href="resume/resume_en.pdf" id="cv-link" target="_blank" rel="noopener"><span class="label">{{ whoami.cv.label }}</span> <span id="cv-text" data-i18n="cv_download">{{ whoami.cv.text }}</span></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- cat research_focus.txt -->
+    <div class="cmd-block" id="research-focus">
+      <div class="prompt-line">
+        <span class="prompt">$</span>
+        <span class="command">cat research_focus.txt</span>
+      </div>
+      <div class="output">
+        <div class="bio-detail research-focus" data-i18n-html="research_focus">{{ research_html | safe }}</div>
+      </div>
+    </div>
+
+    <!-- ls projects/ -->
+    <div class="cmd-block" id="projects">
+      <div class="prompt-line">
+        <span class="prompt">$</span>
+        <span class="command">ls projects/</span>
+      </div>
+      <div class="output">
+        {% for category in projects['categories'] %}
+        <div class="project-category" data-i18n="cat_{{ category.key }}">{{ category.title }}</div>
+        <div class="project-grid">
+          {% for item in category['items'] %}
+          {% set stars = metrics.get(item.key, {}).get('stars') %}
+          <div class="project-item" data-project-key="{{ item.key }}">
+            <a href="https://github.com/{{ item.repo }}" target="_blank" rel="noopener">{{ item.name }}</a>
+            {% if stars %}<span class="stars" data-stars-project="{{ item.key }}">&#9733; {{ stars }}</span>{% endif %}
+            {% if item.pypi %}<span class="metric" data-metric-project="{{ item.key }}" data-metric-type="pypi">PyPI</span>{% endif %}
+            {% if item.docker %}<span class="metric" data-metric-project="{{ item.key }}" data-metric-type="docker">Docker</span>{% endif %}
+            <span class="sep">&mdash;</span>
+            <span class="desc" data-i18n="proj_{{ item.key }}">{{ item.desc }}</span>
+          </div>
+          {% if item.children %}
+          <div class="project-sublist">
+            {% for child in item.children %}
+            {% set child_stars = metrics.get(child.key, {}).get('stars') %}
+            <div class="project-subitem" data-project-key="{{ child.key }}">
+              <a href="https://github.com/{{ child.repo }}" target="_blank" rel="noopener">{{ child.name }}</a>
+              {% if child_stars %}<span class="stars" data-stars-project="{{ child.key }}">&#9733; {{ child_stars }}</span>{% endif %}
+              {% if child.pypi %}<span class="metric" data-metric-project="{{ child.key }}" data-metric-type="pypi">PyPI</span>{% endif %}
+              {% if child.docker %}<span class="metric" data-metric-project="{{ child.key }}" data-metric-type="docker">Docker</span>{% endif %}
+              <span class="sep">&mdash;</span>
+              <span class="desc" data-i18n="proj_{{ child.key }}">{{ child.desc }}</span>
+            </div>
+            {% endfor %}
+          </div>
+          {% endif %}
+          {% endfor %}
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+
+    <!-- cat publications.bib -->
+    <div class="cmd-block" id="publications">
+      <div class="prompt-line">
+        <span class="prompt">$</span>
+        <span class="command">cat publications.bib</span>
+      </div>
+      <div class="output">
+        <ul class="pub-list">
+          {% for pub in publications %}
+          <li class="pub-item">
+            <span class="pub-venue">{{ pub.venue }}</span>
+            <span class="pub-title">{% if pub.url %}<a href="{{ pub.url }}" target="_blank" rel="noopener" data-i18n="{{ pub.key }}">{{ pub.title }}</a>{% else %}<span data-i18n="{{ pub.key }}">{{ pub.title }}</span>{% endif %}</span>
+            <div class="pub-authors">{% for author in pub.authors %}{% if author.me %}<span class="me">{{ author.name }}</span>{% else %}{{ author.name }}{% endif %}{% if not loop.last %}, {% endif %}{% endfor %}</div>
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+    </div>
+
+    <!-- cursor -->
+    <div class="cmd-block">
+      <div class="prompt-line">
+        <span class="prompt">$</span>
+        <span class="cursor"></span>
+      </div>
+    </div>
+
+  </div>
+
+  <footer class="site-status">
+    <span><span data-i18n="last_updated">updated</span> <time id="last-updated" datetime="{{ updated_iso }}">{{ updated_display }}</time></span>
+    <span><span data-i18n="last_built">built</span> <time id="last-built" datetime="{{ built_iso }}">{{ built_display }}</time></span>
+  </footer>
+</div>
+
+<script>window.I18N = {{ i18n | tojson }};</script>
+<script src="script.js?v={{ script_hash }}"></script>
+</body>
+</html>

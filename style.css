@@ -340,7 +340,8 @@ a:focus-visible {
   text-underline-offset: 0.18em;
 }
 
-.project-item .stars {
+.project-item .stars,
+.project-subitem .stars {
   color: var(--stars);
   font-size: 0.75rem;
   white-space: nowrap;

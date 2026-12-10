@@ -1,51 +1,97 @@
 {
-  "updated_at": "2026-12-10T00:39:23.639115+00:00",
+  "updated_at": "2026-12-10T02:13:33.572518+00:00",
   "projects": {
+    "zerodep": {
+      "repo": "Oaklight/zerodep",
+      "pypi_package": "zerodep",
+      "pypi_monthly": 1156,
+      "stars": 13
+    },
     "ToolRegistry": {
-      "pypi_monthly": 2157,
-      "pypi_package": "toolregistry"
+      "repo": "Oaklight/ToolRegistry",
+      "pypi_package": "toolregistry",
+      "pypi_monthly": 1575,
+      "stars": 67
+    },
+    "toolregistry-server": {
+      "repo": "Oaklight/toolregistry-server",
+      "stars": 1
+    },
+    "toolregistry-hub": {
+      "repo": "Oaklight/toolregistry-hub",
+      "stars": 3
     },
     "llm-rosetta": {
-      "pypi_monthly": 7796,
-      "pypi_package": "llm-rosetta"
+      "repo": "Oaklight/llm-rosetta",
+      "pypi_package": "llm-rosetta",
+      "pypi_monthly": 6448,
+      "stars": 102
     },
     "llm-comply": {
-      "pypi_monthly": 5418,
-      "pypi_package": "llm-comply"
-    },
-    "argo-proxy": {
-      "pypi_monthly": 600,
-      "pypi_package": "argo-proxy"
-    },
-    "zerodep": {
-      "pypi_monthly": 1213,
-      "pypi_package": "zerodep"
+      "repo": "Oaklight/llm-comply",
+      "pypi_package": "llm-comply",
+      "pypi_monthly": 5238,
+      "stars": 5
     },
     "tinyleaf": {
-      "pypi_monthly": 165,
-      "pypi_package": "tinyleaf"
+      "repo": "Oaklight/tinyleaf",
+      "pypi_package": "tinyleaf",
+      "pypi_monthly": 163,
+      "stars": 3
     },
-    "WeiLink": {
-      "pypi_monthly": 228,
-      "pypi_package": "weilink"
-    },
-    "asr2clip": {
-      "pypi_monthly": 245,
-      "pypi_package": "asr2clip"
-    },
-    "nps-ctl": {
-      "pypi_monthly": 88,
-      "pypi_package": "nps-ctl"
+    "argo-proxy": {
+      "repo": "Oaklight/argo-proxy",
+      "pypi_package": "argo-proxy",
+      "pypi_monthly": 599,
+      "stars": 28
     },
     "veilrender": {
-      "pypi_monthly": 99,
+      "repo": "Oaklight/veilrender",
       "pypi_package": "veilrender",
+      "pypi_monthly": 95,
+      "docker_image": "oaklight/veilrender",
       "docker_pulls": 8919,
-      "docker_image": "oaklight/veilrender"
+      "stars": 11
+    },
+    "cicada": {
+      "repo": "Oaklight/cicada",
+      "stars": 12
+    },
+    "MANGO": {
+      "repo": "Oaklight/mango",
+      "stars": 3
+    },
+    "Vesper-raft": {
+      "repo": "Oaklight/Vesper-raft",
+      "stars": 55
+    },
+    "WeiLink": {
+      "repo": "Oaklight/weilink",
+      "pypi_package": "weilink",
+      "pypi_monthly": 226,
+      "stars": 19
     },
     "composerize-minimal": {
-      "docker_pulls": 160592,
-      "docker_image": "oaklight/composerize"
+      "repo": "Oaklight/composerize-minimal",
+      "docker_image": "oaklight/composerize",
+      "docker_pulls": 160614,
+      "stars": 42
+    },
+    "onehub_prices": {
+      "repo": "Oaklight/onehub_prices",
+      "stars": 46
+    },
+    "asr2clip": {
+      "repo": "Oaklight/asr2clip",
+      "pypi_package": "asr2clip",
+      "pypi_monthly": 257,
+      "stars": 17
+    },
+    "nps-ctl": {
+      "repo": "Oaklight/nps-ctl",
+      "pypi_package": "nps-ctl",
+      "pypi_monthly": 72,
+      "stars": 1
     }
   }
 }

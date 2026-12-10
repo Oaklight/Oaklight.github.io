@@ -1,0 +1,89 @@
+categories:
+  - key: selected
+    title: Selected Projects
+    items:
+      - key: zerodep
+        name: zerodep
+        repo: Oaklight/zerodep
+        pypi: zerodep
+        desc: Empirical study of zero-dependency Python libraries built under stdlib-only constraints
+      - key: ToolRegistry
+        name: ToolRegistry
+        repo: Oaklight/ToolRegistry
+        pypi: toolregistry
+        desc: Protocol-agnostic tool management for function-calling LLMs
+        children:
+          - key: toolregistry-server
+            name: toolregistry-server
+            repo: Oaklight/toolregistry-server
+            desc: Serve custom tools via OpenAPI and MCP
+          - key: toolregistry-hub
+            name: toolregistry-hub
+            repo: Oaklight/toolregistry-hub
+            desc: Ready-to-use tool collection for LLM agents
+      - key: llm-rosetta
+        name: llm-rosetta
+        repo: Oaklight/llm-rosetta
+        pypi: llm-rosetta
+        desc: Production-ready LLM API translation layer for Python
+        children:
+          - key: llm-comply
+            name: llm-comply
+            repo: Oaklight/llm-comply
+            pypi: llm-comply
+            desc: Multi-format LLM API compliance testing CLI
+      - key: tinyleaf
+        name: tinyleaf
+        repo: Oaklight/tinyleaf
+        pypi: tinyleaf
+        desc: Tiny, local-first, browser-based TeX editor with PDF preview and Git tools
+      - key: argo-proxy
+        name: argo-proxy
+        repo: Oaklight/argo-proxy
+        pypi: argo-proxy
+        desc: "Proxy & translation server for Argo/OpenAI/Anthropic APIs"
+      - key: veilrender
+        name: VeilRender
+        repo: Oaklight/veilrender
+        pypi: veilrender
+        docker: oaklight/veilrender
+        desc: Headless browser rendering API with stealth capabilities
+      - key: cicada
+        name: cicada
+        repo: Oaklight/cicada
+        desc: Collaborative Intelligent CAD Automation Design Agent
+      - key: MANGO
+        name: MANGO
+        repo: Oaklight/mango
+        desc: "Benchmark for evaluating mapping & navigation abilities of LLMs"
+      - key: Vesper-raft
+        name: Vesper-raft
+        repo: Oaklight/Vesper-raft
+        desc: Fault-tolerant distributed KV store using Raft consensus
+  - key: notable
+    title: Notable Tools
+    items:
+      - key: WeiLink
+        name: WeiLink
+        repo: Oaklight/weilink
+        pypi: weilink
+        desc: Lightweight Python SDK for WeChat iLink Bot protocol
+      - key: composerize-minimal
+        name: composerize-minimal
+        repo: Oaklight/composerize-minimal
+        docker: oaklight/composerize
+        desc: "Self-hosted composerize suite, minimally dockerized ~7MB"
+      - key: onehub_prices
+        name: onehub_prices
+        repo: Oaklight/onehub_prices
+        desc: OneHub pricing maintenance via API
+      - key: asr2clip
+        name: asr2clip
+        repo: Oaklight/asr2clip
+        pypi: asr2clip
+        desc: CLI tool to convert speech to clipboard text
+      - key: nps-ctl
+        name: nps-ctl
+        repo: Oaklight/nps-ctl
+        pypi: nps-ctl
+        desc: "Python CLI & library for managing NPS edge servers"

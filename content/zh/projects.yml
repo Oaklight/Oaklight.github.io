@@ -1,0 +1,89 @@
+categories:
+  - key: selected
+    title: 精选项目
+    items:
+      - key: zerodep
+        name: zerodep
+        repo: Oaklight/zerodep
+        pypi: zerodep
+        desc: 面向零依赖 Python 库的实证研究，在仅使用标准库约束下构建与评测
+      - key: ToolRegistry
+        name: ToolRegistry
+        repo: Oaklight/ToolRegistry
+        pypi: toolregistry
+        desc: 协议无关的函数调用 LLM 工具管理库
+        children:
+          - key: toolregistry-server
+            name: toolregistry-server
+            repo: Oaklight/toolregistry-server
+            desc: 通过 OpenAPI 和 MCP 提供自定义工具服务
+          - key: toolregistry-hub
+            name: toolregistry-hub
+            repo: Oaklight/toolregistry-hub
+            desc: LLM 智能体即用型工具集合
+      - key: llm-rosetta
+        name: llm-rosetta
+        repo: Oaklight/llm-rosetta
+        pypi: llm-rosetta
+        desc: 生产级 Python LLM API 翻译层
+        children:
+          - key: llm-comply
+            name: llm-comply
+            repo: Oaklight/llm-comply
+            pypi: llm-comply
+            desc: 多格式 LLM API 合规测试 CLI
+      - key: tinyleaf
+        name: tinyleaf
+        repo: Oaklight/tinyleaf
+        pypi: tinyleaf
+        desc: 本地优先的轻量级浏览器 TeX 编辑器，支持 PDF 预览和 Git 工具
+      - key: argo-proxy
+        name: argo-proxy
+        repo: Oaklight/argo-proxy
+        pypi: argo-proxy
+        desc: Argo/OpenAI/Anthropic API 代理与翻译服务器
+      - key: veilrender
+        name: VeilRender
+        repo: Oaklight/veilrender
+        pypi: veilrender
+        docker: oaklight/veilrender
+        desc: 具备隐身能力的无头浏览器渲染 API
+      - key: cicada
+        name: cicada
+        repo: Oaklight/cicada
+        desc: 协作式智能 CAD 自动化设计智能体
+      - key: MANGO
+        name: MANGO
+        repo: Oaklight/mango
+        desc: LLM 地图理解与导航能力评测基准
+      - key: Vesper-raft
+        name: Vesper-raft
+        repo: Oaklight/Vesper-raft
+        desc: 基于 Raft 共识算法的容错分布式键值存储
+  - key: notable
+    title: 值得一提的工具
+    items:
+      - key: WeiLink
+        name: WeiLink
+        repo: Oaklight/weilink
+        pypi: weilink
+        desc: 轻量级微信 iLink Bot 协议 Python SDK
+      - key: composerize-minimal
+        name: composerize-minimal
+        repo: Oaklight/composerize-minimal
+        docker: oaklight/composerize
+        desc: 自托管 composerize 套件，极简 Docker 化 ~7MB
+      - key: onehub_prices
+        name: onehub_prices
+        repo: Oaklight/onehub_prices
+        desc: OneHub 定价维护 API
+      - key: asr2clip
+        name: asr2clip
+        repo: Oaklight/asr2clip
+        pypi: asr2clip
+        desc: 语音转剪贴板文本 CLI 工具
+      - key: nps-ctl
+        name: nps-ctl
+        repo: Oaklight/nps-ctl
+        pypi: nps-ctl
+        desc: NPS 边缘服务器管理 Python CLI 和库
