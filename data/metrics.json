@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T04:36:04.075384+00:00",
+  "updated_at": "2026-12-10T18:02:46.501697+00:00",
   "projects": {
     "zerodep": {
       "repo": "Oaklight/zerodep",
@@ -28,7 +28,7 @@
     "toolregistry-hub": {
       "repo": "Oaklight/toolregistry-hub",
       "docker_image": "oaklight/toolregistry-hub-server",
-      "docker_pulls": 6187,
+      "docker_pulls": 6189,
       "stars": 3
     },
     "llm-rosetta": {
@@ -36,7 +36,7 @@
       "pypi_package": "llm-rosetta",
       "pypi_monthly": 6448,
       "docker_image": "oaklight/llm-rosetta-gateway",
-      "docker_pulls": 51260,
+      "docker_pulls": 52626,
       "stars": 102
     },
     "llm-comply": {
@@ -72,7 +72,7 @@
       "pypi_package": "veilrender",
       "pypi_monthly": 95,
       "docker_image": "oaklight/veilrender",
-      "docker_pulls": 8919,
+      "docker_pulls": 8921,
       "stars": 11
     },
     "WeiLink": {
@@ -84,7 +84,7 @@
     "composerize-minimal": {
       "repo": "Oaklight/composerize-minimal",
       "docker_image": "oaklight/composerize",
-      "docker_pulls": 160633,
+      "docker_pulls": 160784,
       "stars": 42
     },
     "onehub_prices": {
