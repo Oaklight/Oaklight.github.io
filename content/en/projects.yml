@@ -1,12 +1,23 @@
 categories:
-  - key: selected
-    title: Selected Projects
+  - key: research
+    title: Research Projects
     items:
       - key: zerodep
         name: zerodep
         repo: Oaklight/zerodep
         pypi: zerodep
         desc: Empirical study of zero-dependency Python libraries built under stdlib-only constraints
+      - key: MANGO
+        name: MANGO
+        repo: Oaklight/mango
+        desc: "Benchmark for evaluating mapping & navigation abilities of LLMs"
+      - key: Vesper-raft
+        name: Vesper-raft
+        repo: Oaklight/Vesper-raft
+        desc: Fault-tolerant distributed KV store using Raft consensus
+  - key: engineering
+    title: LLM & Agentic Engineering
+    items:
       - key: ToolRegistry
         name: ToolRegistry
         repo: Oaklight/ToolRegistry
@@ -20,11 +31,13 @@ categories:
           - key: toolregistry-hub
             name: toolregistry-hub
             repo: Oaklight/toolregistry-hub
+            docker: oaklight/toolregistry-hub-server
             desc: Ready-to-use tool collection for LLM agents
       - key: llm-rosetta
         name: llm-rosetta
         repo: Oaklight/llm-rosetta
         pypi: llm-rosetta
+        docker: oaklight/llm-rosetta-gateway
         desc: Production-ready LLM API translation layer for Python
         children:
           - key: llm-comply
@@ -32,37 +45,34 @@ categories:
             repo: Oaklight/llm-comply
             pypi: llm-comply
             desc: Multi-format LLM API compliance testing CLI
+          - key: argo-proxy
+            name: argo-proxy
+            repo: Oaklight/argo-proxy
+            pypi: argo-proxy
+            desc: "Proxy & translation server for Argo/OpenAI/Anthropic APIs"
+          - key: asksage-proxy
+            name: asksage-proxy
+            repo: Oaklight/asksage-proxy
+            pypi: asksage-proxy
+            desc: OpenAI-compatible proxy server for the AskSage API
+      - key: cicada
+        name: cicada
+        repo: Oaklight/cicada
+        desc: Collaborative Intelligent CAD Automation Design Agent
+  - key: toolchain
+    title: Toolchain
+    items:
       - key: tinyleaf
         name: tinyleaf
         repo: Oaklight/tinyleaf
         pypi: tinyleaf
         desc: Tiny, local-first, browser-based TeX editor with PDF preview and Git tools
-      - key: argo-proxy
-        name: argo-proxy
-        repo: Oaklight/argo-proxy
-        pypi: argo-proxy
-        desc: "Proxy & translation server for Argo/OpenAI/Anthropic APIs"
       - key: veilrender
         name: VeilRender
         repo: Oaklight/veilrender
         pypi: veilrender
         docker: oaklight/veilrender
         desc: Headless browser rendering API with stealth capabilities
-      - key: cicada
-        name: cicada
-        repo: Oaklight/cicada
-        desc: Collaborative Intelligent CAD Automation Design Agent
-      - key: MANGO
-        name: MANGO
-        repo: Oaklight/mango
-        desc: "Benchmark for evaluating mapping & navigation abilities of LLMs"
-      - key: Vesper-raft
-        name: Vesper-raft
-        repo: Oaklight/Vesper-raft
-        desc: Fault-tolerant distributed KV store using Raft consensus
-  - key: notable
-    title: Notable Tools
-    items:
       - key: WeiLink
         name: WeiLink
         repo: Oaklight/weilink
@@ -87,3 +97,8 @@ categories:
         repo: Oaklight/nps-ctl
         pypi: nps-ctl
         desc: "Python CLI & library for managing NPS edge servers"
+      - key: snugpy
+        name: snugpy
+        repo: Oaklight/snugpy
+        pypi: snugpy
+        desc: Build and measure compact, full-compatibility CPython distributions

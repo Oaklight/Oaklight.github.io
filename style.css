@@ -347,7 +347,8 @@ a:focus-visible {
   white-space: nowrap;
 }
 
-.project-item .metric {
+.project-item .metric,
+.project-subitem .metric {
   display: inline-flex;
   align-items: center;
   padding: 1px 7px;
@@ -360,15 +361,18 @@ a:focus-visible {
   background: color-mix(in srgb, var(--tag-bg) 88%, transparent);
 }
 
-.project-item .metric[data-metric-type="pypi"] {
+.project-item .metric[data-metric-type="pypi"],
+.project-subitem .metric[data-metric-type="pypi"] {
   color: var(--command);
 }
 
-.project-item .metric[data-metric-type="docker"] {
+.project-item .metric[data-metric-type="docker"],
+.project-subitem .metric[data-metric-type="docker"] {
   color: var(--link);
 }
 
-.project-item .metric.metric-muted {
+.project-item .metric.metric-muted,
+.project-subitem .metric.metric-muted {
   color: var(--text-dim);
   opacity: 0.85;
 }

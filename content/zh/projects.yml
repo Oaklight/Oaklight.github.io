@@ -1,12 +1,23 @@
 categories:
-  - key: selected
-    title: 精选项目
+  - key: research
+    title: 研究项目
     items:
       - key: zerodep
         name: zerodep
         repo: Oaklight/zerodep
         pypi: zerodep
         desc: 面向零依赖 Python 库的实证研究，在仅使用标准库约束下构建与评测
+      - key: MANGO
+        name: MANGO
+        repo: Oaklight/mango
+        desc: LLM 地图理解与导航能力评测基准
+      - key: Vesper-raft
+        name: Vesper-raft
+        repo: Oaklight/Vesper-raft
+        desc: 基于 Raft 共识算法的容错分布式键值存储
+  - key: engineering
+    title: LLM 与智能体工程
+    items:
       - key: ToolRegistry
         name: ToolRegistry
         repo: Oaklight/ToolRegistry
@@ -20,11 +31,13 @@ categories:
           - key: toolregistry-hub
             name: toolregistry-hub
             repo: Oaklight/toolregistry-hub
+            docker: oaklight/toolregistry-hub-server
             desc: LLM 智能体即用型工具集合
       - key: llm-rosetta
         name: llm-rosetta
         repo: Oaklight/llm-rosetta
         pypi: llm-rosetta
+        docker: oaklight/llm-rosetta-gateway
         desc: 生产级 Python LLM API 翻译层
         children:
           - key: llm-comply
@@ -32,37 +45,34 @@ categories:
             repo: Oaklight/llm-comply
             pypi: llm-comply
             desc: 多格式 LLM API 合规测试 CLI
+          - key: argo-proxy
+            name: argo-proxy
+            repo: Oaklight/argo-proxy
+            pypi: argo-proxy
+            desc: Argo/OpenAI/Anthropic API 代理与翻译服务器
+          - key: asksage-proxy
+            name: asksage-proxy
+            repo: Oaklight/asksage-proxy
+            pypi: asksage-proxy
+            desc: AskSage API 的 OpenAI 兼容代理服务器
+      - key: cicada
+        name: cicada
+        repo: Oaklight/cicada
+        desc: 协作式智能 CAD 自动化设计智能体
+  - key: toolchain
+    title: 工具链
+    items:
       - key: tinyleaf
         name: tinyleaf
         repo: Oaklight/tinyleaf
         pypi: tinyleaf
         desc: 本地优先的轻量级浏览器 TeX 编辑器，支持 PDF 预览和 Git 工具
-      - key: argo-proxy
-        name: argo-proxy
-        repo: Oaklight/argo-proxy
-        pypi: argo-proxy
-        desc: Argo/OpenAI/Anthropic API 代理与翻译服务器
       - key: veilrender
         name: VeilRender
         repo: Oaklight/veilrender
         pypi: veilrender
         docker: oaklight/veilrender
         desc: 具备隐身能力的无头浏览器渲染 API
-      - key: cicada
-        name: cicada
-        repo: Oaklight/cicada
-        desc: 协作式智能 CAD 自动化设计智能体
-      - key: MANGO
-        name: MANGO
-        repo: Oaklight/mango
-        desc: LLM 地图理解与导航能力评测基准
-      - key: Vesper-raft
-        name: Vesper-raft
-        repo: Oaklight/Vesper-raft
-        desc: 基于 Raft 共识算法的容错分布式键值存储
-  - key: notable
-    title: 值得一提的工具
-    items:
       - key: WeiLink
         name: WeiLink
         repo: Oaklight/weilink
@@ -87,3 +97,8 @@ categories:
         repo: Oaklight/nps-ctl
         pypi: nps-ctl
         desc: NPS 边缘服务器管理 Python CLI 和库
+      - key: snugpy
+        name: snugpy
+        repo: Oaklight/snugpy
+        pypi: snugpy
+        desc: 构建并度量紧凑、完全兼容的 CPython 发行版
