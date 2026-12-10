@@ -39,7 +39,7 @@
       root.setAttribute('data-theme', savedTheme || (systemPrefersLight ? 'light' : 'dark'));
     })();
   </script>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 
@@ -304,15 +304,14 @@
       </div>
     </div>
 
-    <footer class="site-status">
-      <span><span data-i18n="last_updated">last updated</span>: <time id="last-updated">&mdash;</time></span>
-      <span class="status-sep">&middot;</span>
-      <span><span data-i18n="last_built">last built</span>: <time id="last-built">&mdash;</time></span>
-    </footer>
-
   </div>
+
+  <footer class="site-status">
+    <span><span data-i18n="last_updated">updated</span> <time id="last-updated">&mdash;</time></span>
+    <span><span data-i18n="last_built">built</span> <time id="last-built">&mdash;</time></span>
+  </footer>
 </div>
 
-<script src="script.js"></script>
+<script src="script.js?v=2"></script>
 </body>
 </html>

@@ -36,8 +36,8 @@ const I18N = {
     proj_tinyleaf: 'Tiny, local-first, browser-based TeX editor with PDF preview and Git tools',
     proj_asr2clip: 'CLI tool to convert speech to clipboard text',
     cv_download: 'download (PDF)',
-    last_updated: 'last updated',
-    last_built: 'last built',
+    last_updated: 'updated',
+    last_built: 'built',
     pub_zerodep: 'Stdlib or Third-Party? Empirical Performance and Correctness of LLM-Assisted Zero-Dependency Python Libraries',
     pub_rosetta: 'LLM-Rosetta: A Hub-and-Spoke Intermediate Representation for Cross-Provider LLM API Translation',
     pub_unified_tool: 'Unified Tool Integration for LLMs: A Protocol-Agnostic Approach to Function Calling',
@@ -84,8 +84,8 @@ const I18N = {
     proj_tinyleaf: '本地优先的轻量级浏览器 TeX 编辑器，支持 PDF 预览和 Git 工具',
     proj_asr2clip: '语音转剪贴板文本 CLI 工具',
     cv_download: '下载简历 (PDF)',
-    last_updated: '最近更新',
-    last_built: '最近构建',
+    last_updated: '更新',
+    last_built: '构建',
     pub_zerodep: 'Stdlib or Third-Party? LLM 辅助零依赖 Python 库的性能与正确性实证研究',
     pub_rosetta: 'LLM-Rosetta：面向跨提供商 LLM API 翻译的中心辐射型中间表示',
     pub_unified_tool: 'LLM 统一工具集成：协议无关的函数调用方法',
@@ -102,7 +102,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const systemThemeQuery = window.matchMedia('(prefers-color-scheme: light)');
 
   loadCachedMetrics();
-  loadBuildTimestamp();
+  loadLastUpdated();
+  setTimestamp('last-built', document.lastModified);
 
   // --- Theme switching ---
   const themeButtons = document.querySelectorAll('[data-theme-btn]');
@@ -208,7 +209,6 @@ document.addEventListener('DOMContentLoaded', () => {
       if (!resp.ok) return;
       const data = await resp.json();
       const projects = data.projects || {};
-      setTimestamp('last-updated', data.updated_at);
 
       document.querySelectorAll('[data-metric-project]').forEach((el) => {
         const project = el.dataset.metricProject;
@@ -242,16 +242,24 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
-  async function loadBuildTimestamp() {
+  async function loadLastUpdated() {
+    const paths = ['index.html', 'script.js'];
     try {
-      const resp = await fetch(window.location.pathname, {
-        method: 'HEAD',
-        cache: 'no-store',
-      });
-      if (!resp.ok) return;
-      setTimestamp('last-built', resp.headers.get('last-modified'));
+      const dates = await Promise.all(
+        paths.map(async (path) => {
+          const resp = await fetch(
+            `https://api.github.com/repos/Oaklight/Oaklight.github.io/commits?path=${path}&per_page=1`,
+          );
+          if (!resp.ok) return null;
+          const commits = await resp.json();
+          const date = commits[0]?.commit?.committer?.date;
+          return date ? new Date(date) : null;
+        }),
+      );
+      const latest = dates.filter(Boolean).sort((a, b) => b - a)[0];
+      if (latest) setTimestamp('last-updated', latest.toISOString());
     } catch (_) {
-      // Keep the placeholder if the header is unavailable.
+      // Leave the placeholder if the commit history is unavailable.
     }
   }
 
