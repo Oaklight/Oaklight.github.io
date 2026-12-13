@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-12T18:03:06.955079+00:00",
+  "updated_at": "2026-12-13T17:32:15.089664+00:00",
   "projects": {
     "zerodep": {
       "repo": "Oaklight/zerodep",
       "pypi_package": "zerodep",
-      "pypi_monthly": 1160,
+      "pypi_monthly": 1153,
       "stars": 13
     },
     "MANGO": {
@@ -18,7 +18,7 @@
     "ToolRegistry": {
       "repo": "Oaklight/ToolRegistry",
       "pypi_package": "toolregistry",
-      "pypi_monthly": 1345,
+      "pypi_monthly": 1305,
       "stars": 67
     },
     "toolregistry-server": {
@@ -28,33 +28,33 @@
     "toolregistry-hub": {
       "repo": "Oaklight/toolregistry-hub",
       "docker_image": "oaklight/toolregistry-hub-server",
-      "docker_pulls": 6195,
+      "docker_pulls": 6275,
       "stars": 3
     },
     "llm-rosetta": {
       "repo": "Oaklight/llm-rosetta",
       "pypi_package": "llm-rosetta",
-      "pypi_monthly": 6625,
+      "pypi_monthly": 6595,
       "docker_image": "oaklight/llm-rosetta-gateway",
-      "docker_pulls": 53524,
+      "docker_pulls": 53650,
       "stars": 105
     },
     "llm-comply": {
       "repo": "Oaklight/llm-comply",
       "pypi_package": "llm-comply",
-      "pypi_monthly": 5391,
+      "pypi_monthly": 5317,
       "stars": 5
     },
     "argo-proxy": {
       "repo": "Oaklight/argo-proxy",
       "pypi_package": "argo-proxy",
-      "pypi_monthly": 694,
+      "pypi_monthly": 702,
       "stars": 28
     },
     "asksage-proxy": {
       "repo": "Oaklight/asksage-proxy",
       "pypi_package": "asksage-proxy",
-      "pypi_monthly": 280,
+      "pypi_monthly": 293,
       "stars": 2
     },
     "cicada": {
@@ -64,27 +64,27 @@
     "tinyleaf": {
       "repo": "Oaklight/tinyleaf",
       "pypi_package": "tinyleaf",
-      "pypi_monthly": 167,
+      "pypi_monthly": 170,
       "stars": 4
     },
     "veilrender": {
       "repo": "Oaklight/veilrender",
       "pypi_package": "veilrender",
-      "pypi_monthly": 94,
+      "pypi_monthly": 71,
       "docker_image": "oaklight/veilrender",
-      "docker_pulls": 8987,
+      "docker_pulls": 9039,
       "stars": 11
     },
     "WeiLink": {
       "repo": "Oaklight/weilink",
       "pypi_package": "weilink",
-      "pypi_monthly": 234,
+      "pypi_monthly": 229,
       "stars": 19
     },
     "composerize-minimal": {
       "repo": "Oaklight/composerize-minimal",
       "docker_image": "oaklight/composerize",
-      "docker_pulls": 161370,
+      "docker_pulls": 161653,
       "stars": 42
     },
     "onehub_prices": {
@@ -100,13 +100,13 @@
     "nps-ctl": {
       "repo": "Oaklight/nps-ctl",
       "pypi_package": "nps-ctl",
-      "pypi_monthly": 70,
+      "pypi_monthly": 72,
       "stars": 1
     },
     "snugpy": {
       "repo": "Oaklight/snugpy",
       "pypi_package": "snugpy",
-      "pypi_monthly": 175,
+      "pypi_monthly": 176,
       "stars": 0
     }
   }
