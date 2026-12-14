@@ -73,6 +73,18 @@ categories:
         pypi: veilrender
         docker: oaklight/veilrender
         desc: 具备隐身能力的无头浏览器渲染 API
+      - key: searxng-reranker
+        name: searxng-bm25-reranker
+        repo: Oaklight/searxng-bm25-reranker
+        pypi: searxng-bm25-reranker
+        docker: oaklight/searxng
+        desc: 面向 SearXNG 的 BM25 与语义重排序插件
+        children:
+          - key: searxng-sem-reranker
+            name: searxng-sem-reranker
+            repo: Oaklight/searxng-bm25-reranker
+            pypi: searxng-sem-reranker
+            desc: 可选的向量、交叉编码器与决策阶段
       - key: WeiLink
         name: WeiLink
         repo: Oaklight/weilink

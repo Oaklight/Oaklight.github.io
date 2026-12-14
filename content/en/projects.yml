@@ -73,6 +73,18 @@ categories:
         pypi: veilrender
         docker: oaklight/veilrender
         desc: Headless browser rendering API with stealth capabilities
+      - key: searxng-reranker
+        name: searxng-bm25-reranker
+        repo: Oaklight/searxng-bm25-reranker
+        pypi: searxng-bm25-reranker
+        docker: oaklight/searxng
+        desc: BM25 and semantic reranking plugins for SearXNG
+        children:
+          - key: searxng-sem-reranker
+            name: searxng-sem-reranker
+            repo: Oaklight/searxng-bm25-reranker
+            pypi: searxng-sem-reranker
+            desc: Optional embedding, cross-encoder, and decision stages
       - key: WeiLink
         name: WeiLink
         repo: Oaklight/weilink
