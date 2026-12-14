@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T06:33:13.337499+00:00",
+  "updated_at": "2026-12-14T19:02:54.397825+00:00",
   "projects": {
     "zerodep": {
       "repo": "Oaklight/zerodep",
@@ -28,7 +28,7 @@
     "toolregistry-hub": {
       "repo": "Oaklight/toolregistry-hub",
       "docker_image": "oaklight/toolregistry-hub-server",
-      "docker_pulls": 6314,
+      "docker_pulls": 6328,
       "stars": 3
     },
     "llm-rosetta": {
@@ -36,7 +36,7 @@
       "pypi_package": "llm-rosetta",
       "pypi_monthly": 6555,
       "docker_image": "oaklight/llm-rosetta-gateway",
-      "docker_pulls": 54996,
+      "docker_pulls": 55237,
       "stars": 105
     },
     "llm-comply": {
@@ -72,7 +72,7 @@
       "pypi_package": "veilrender",
       "pypi_monthly": 58,
       "docker_image": "oaklight/veilrender",
-      "docker_pulls": 9177,
+      "docker_pulls": 9182,
       "stars": 11
     },
     "searxng-reranker": {
@@ -80,7 +80,7 @@
       "pypi_package": "searxng-bm25-reranker",
       "pypi_monthly": 314,
       "docker_image": "oaklight/searxng",
-      "docker_pulls": 34498,
+      "docker_pulls": 34657,
       "stars": 29
     },
     "searxng-sem-reranker": {
@@ -98,7 +98,7 @@
     "composerize-minimal": {
       "repo": "Oaklight/composerize-minimal",
       "docker_image": "oaklight/composerize",
-      "docker_pulls": 161820,
+      "docker_pulls": 161983,
       "stars": 42
     },
     "onehub_prices": {
