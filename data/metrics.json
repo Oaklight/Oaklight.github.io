@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-14T19:02:54.397825+00:00",
+  "updated_at": "2026-12-15T22:58:24.412343+00:00",
   "projects": {
     "zerodep": {
       "repo": "Oaklight/zerodep",
       "pypi_package": "zerodep",
-      "pypi_monthly": 1194,
+      "pypi_monthly": 1243,
       "stars": 13
     },
     "MANGO": {
@@ -18,7 +18,7 @@
     "ToolRegistry": {
       "repo": "Oaklight/ToolRegistry",
       "pypi_package": "toolregistry",
-      "pypi_monthly": 1368,
+      "pypi_monthly": 1423,
       "stars": 67
     },
     "toolregistry-server": {
@@ -28,33 +28,33 @@
     "toolregistry-hub": {
       "repo": "Oaklight/toolregistry-hub",
       "docker_image": "oaklight/toolregistry-hub-server",
-      "docker_pulls": 6328,
+      "docker_pulls": 6413,
       "stars": 3
     },
     "llm-rosetta": {
       "repo": "Oaklight/llm-rosetta",
       "pypi_package": "llm-rosetta",
-      "pypi_monthly": 6555,
+      "pypi_monthly": 7301,
       "docker_image": "oaklight/llm-rosetta-gateway",
-      "docker_pulls": 55237,
+      "docker_pulls": 55819,
       "stars": 105
     },
     "llm-comply": {
       "repo": "Oaklight/llm-comply",
       "pypi_package": "llm-comply",
-      "pypi_monthly": 5228,
+      "pypi_monthly": 4996,
       "stars": 5
     },
     "argo-proxy": {
       "repo": "Oaklight/argo-proxy",
       "pypi_package": "argo-proxy",
-      "pypi_monthly": 671,
+      "pypi_monthly": 645,
       "stars": 27
     },
     "asksage-proxy": {
       "repo": "Oaklight/asksage-proxy",
       "pypi_package": "asksage-proxy",
-      "pypi_monthly": 296,
+      "pypi_monthly": 299,
       "stars": 2
     },
     "cicada": {
@@ -64,13 +64,13 @@
     "tinyleaf": {
       "repo": "Oaklight/tinyleaf",
       "pypi_package": "tinyleaf",
-      "pypi_monthly": 175,
+      "pypi_monthly": 177,
       "stars": 4
     },
     "veilrender": {
       "repo": "Oaklight/veilrender",
       "pypi_package": "veilrender",
-      "pypi_monthly": 58,
+      "pypi_monthly": 57,
       "docker_image": "oaklight/veilrender",
       "docker_pulls": 9182,
       "stars": 11
@@ -78,27 +78,27 @@
     "searxng-reranker": {
       "repo": "Oaklight/searxng-bm25-reranker",
       "pypi_package": "searxng-bm25-reranker",
-      "pypi_monthly": 314,
+      "pypi_monthly": 431,
       "docker_image": "oaklight/searxng",
-      "docker_pulls": 34657,
+      "docker_pulls": 34847,
       "stars": 29
     },
     "searxng-sem-reranker": {
       "repo": "Oaklight/searxng-bm25-reranker",
       "pypi_package": "searxng-sem-reranker",
-      "pypi_monthly": 132,
+      "pypi_monthly": 234,
       "stars": 29
     },
     "WeiLink": {
       "repo": "Oaklight/weilink",
       "pypi_package": "weilink",
-      "pypi_monthly": 229,
+      "pypi_monthly": 234,
       "stars": 19
     },
     "composerize-minimal": {
       "repo": "Oaklight/composerize-minimal",
       "docker_image": "oaklight/composerize",
-      "docker_pulls": 161983,
+      "docker_pulls": 162341,
       "stars": 42
     },
     "onehub_prices": {
